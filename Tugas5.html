@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Gambar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #6c757d;
+            font-size: 1.1em;
+            margin-bottom: 50px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            padding: 20px 0;
+        }
+
+        figure {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin: 0;
+        }
+
+        figure:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        figure img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        figcaption {
+            padding: 20px;
+            color: #495057;
+            line-height: 1.6;
+        }
+
+        figcaption strong {
+            display: block;
+            color: #2c3e50;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+            }
+
+            .gallery {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖼️ Koleksi Pemandangan Adly</h1>
+        <p class="subtitle">Koleksi Foto Pemandangan Indah</p>
+
+        <div class="gallery">
+            <figure>
+                <img src="https://via.placeholder.com/400x300/3498db/ffffff?text=Gunung+Megah" alt="Pemandangan gunung dengan langit biru">
+                <figcaption>
+                    <strong>Puncak Megah</strong>
+                    Pemandangan gunung yang menjulang tinggi dengan langit biru cerah di sore hari. Keindahan alam yang menakjubkan dan udara yang segar.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://via.placeholder.com/400x300/2ecc71/ffffff?text=Pantai+Tropis" alt="Pantai dengan pasir putih dan air jernih">
+                <figcaption>
+                    <strong>Pantai Tropis</strong>
+                    Pantai berpasir putih dengan air laut yang jernih dan tenang. Tempat yang sempurna untuk bersantai dan menikmati keindahan laut.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://via.placeholder.com/400x300/e74c3c/ffffff?text=Sunset+Indah" alt="Matahari terbenam di horizon">
+                <figcaption>
+                    <strong>Sunset Indah</strong>
+                    Matahari terbenam yang mempesona dengan gradasi warna oranye dan merah di langit. Momen yang sempurna untuk mengabadikan keindahan alam.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://via.placeholder.com/400x300/9b59b6/ffffff?text=Hutan+Hijau" alt="Hutan dengan pepohonan lebat">
+                <figcaption>
+                    <strong>Hutan Hijau</strong>
+                    Hutan lebat dengan pepohonan tinggi yang rindang. Suasana yang asri dan menenangkan dengan udara yang sejuk dan segar.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://via.placeholder.com/400x300/f39c12/ffffff?text=Padang+Bunga" alt="Padang bunga berwarna-warni">
+                <figcaption>
+                    <strong>Padang Bunga</strong>
+                    Hamparan bunga berwarna-warni yang indah di padang luas. Pemandangan yang memukau dan aroma bunga yang harum.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://via.placeholder.com/400x300/1abc9c/ffffff?text=Air+Terjun" alt="Air terjun yang deras">
+                <figcaption>
+                    <strong>Air Terjun Megah</strong>
+                    Air terjun yang mengalir deras dari ketinggian. Suara gemericik air yang menenangkan dan pemandangan yang memukau mata.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://via.placeholder.com/400x300/34495e/ffffff?text=Danau+Tenang" alt="Danau yang tenang dengan refleksi">
+                <figcaption>
+                    <strong>Danau Tenang</strong>
+                    Danau yang tenang dengan refleksi pemandangan sekitar. Air yang jernih dan suasana yang damai menciptakan ketenangan batin.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="https://via.placeholder.com/400x300/e67e22/ffffff?text=Lembah+Hijau" alt="Lembah hijau dengan bukit">
+                <figcaption>
+                    <strong>Lembah Hijau</strong>
+                    Lembah hijau yang luas dikelilingi bukit-bukit. Pemandangan alam yang asri dan menenangkan dengan udara pegunungan yang sejuk.
+                </figcaption>
+            </figure>
+        </div>
+    </div>
+</body>
+</html>

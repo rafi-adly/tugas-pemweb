@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Kuliah Semester Gasal 2025/2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #16a085 0%, #1abc9c 100%);
+            color: white;
+            padding: 30px 40px;
+        }
+
+        .header h1 {
+            font-size: 2.2em;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #f8f9fa;
+            color: #2c3e50;
+            padding: 18px 15px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 0.95em;
+            text-transform: uppercase;
+            border: 1px solid #dee2e6;
+            letter-spacing: 0.5px;
+        }
+
+        th:first-child {
+            text-align: left;
+            background: #ffffff;
+        }
+
+        td {
+            padding: 25px 15px;
+            border: 1px solid #dee2e6;
+            vertical-align: top;
+            min-height: 100px;
+            background: #ffffff;
+        }
+
+        td:first-child {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #495057;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .kosong {
+            text-align: center;
+            color: #adb5bd;
+        }
+
+        .kode-mk {
+            display: inline-block;
+            background: #16a085;
+            color: white;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.85em;
+            margin-bottom: 10px;
+        }
+
+        .nama-mk {
+            font-weight: 600;
+            color: #2c3e50;
+            font-size: 1em;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+
+        .detail {
+            display: flex;
+            align-items: center;
+            color: #6c757d;
+            font-size: 0.9em;
+            margin-top: 6px;
+        }
+
+        .detail svg {
+            width: 16px;
+            height: 16px;
+            margin-right: 6px;
+        }
+
+        .waktu-detail {
+            margin-bottom: 4px;
+        }
+
+        .keterangan {
+            margin: 30px;
+            padding: 20px;
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            border-radius: 6px;
+        }
+
+        .keterangan h3 {
+            color: #856404;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .keterangan p {
+            color: #856404;
+            line-height: 1.7;
+            font-size: 0.95em;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.5em;
+            }
+
+            th, td {
+                padding: 12px 8px;
+                font-size: 0.85em;
+            }
+
+            .keterangan {
+                margin: 20px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Daftar Kuliah Anda</h1>
+            <p>Semester Gasal 2025/2026</p>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>WAKTU</th>
+                        <th>SENIN</th>
+                        <th>SELASA</th>
+                        <th>RABU</th>
+                        <th>KAMIS</th>
+                        <th>JUMAT</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>07:00 - 08:50</td>
+                        <td class="kosong">-</td>
+                        <td>
+                            <div class="nama-mk">Komunikasi Profesional (A)</div>
+                            <div class="detail waktu-detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                07:00 - 08:50
+                            </div>
+                            <div class="detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                TW2 703
+                            </div>
+                        </td>
+                        <td class="kosong">-</td>
+                        <td>
+                            <div class="nama-mk">Pemrograman Web (A)</div>
+                            <div class="detail waktu-detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                07:00 - 09:50
+                            </div>
+                            <div class="detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                TW2 702
+                            </div>
+                        </td>
+                        <td>
+                            <div class="nama-mk">Internet of Things (A)</div>
+                            <div class="detail waktu-detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                07:00 - 09:50
+                            </div>
+                            <div class="detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                TW2 704
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>09:00 - 10:50</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 - 12:50</td>
+                        <td class="kosong">-</td>
+                        <td>
+                            <div class="nama-mk">Keamanan Jaringan Komputer (A)</div>
+                            <div class="detail waktu-detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                10:00 - 12:50
+                            </div>
+                            <div class="detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                TW2 703
+                            </div>
+                        </td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                    </tr>
+                    <tr>
+                        <td>13:00 - 14:50</td>
+                        <td class="kosong">-</td>
+                        <td>
+                            <div class="nama-mk">Ethical Hacking dan Uji Keamanan Siber (A)</div>
+                            <div class="detail waktu-detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                13:30 - 17:20
+                            </div>
+                            <div class="detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                THEATER-A
+                            </div>
+                        </td>
+                        <td>
+                            <div class="nama-mk">Komunikasi Data dan Jaringan Komputer (A)</div>
+                            <div class="detail waktu-detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                13:30 - 16:20
+                            </div>
+                            <div class="detail">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                                TW2 702
+                            </div>
+                        </td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                    </tr>
+                    <tr>
+                        <td>15:00 - 16:50</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                        <td class="kosong">-</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="keterangan">
+            <h3>📌 Informasi Penting</h3>
+            <p>
+                Jangan Bolos, Rajin Belajar, dan Semangat :)
+            </p>
+        </div>
+    </div>
+</body>
+</html>
